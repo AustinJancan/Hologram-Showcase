@@ -30,3 +30,10 @@ Austin Jancan — product concept, UX direction, iterative development and testi
 ---
 
 This is a public product showcase. The application source, internal data and commercial assets are not distributed here.
+
+
+## Product screenshot
+
+A live studio example showing an editable 3D display riser.
+
+<img width="1363" height="936" alt="Hologram-live-studio(1)" src="https://github.com/user-attachments/assets/1989ce0d-3919-4d66-b22d-913d905faf7c" />
